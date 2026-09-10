@@ -2,704 +2,1219 @@
 <html lang="zh-Hant">
   <head>
     <meta charset="utf-8" />
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-5XLN9WHGD4"></script>
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-5XLN9WHGD4"
+    ></script>
     <script>
       window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-
-      gtag('config', 'G-5XLN9WHGD4');
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+      gtag("config", "G-5XLN9WHGD4");
     </script>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>宸鑑｜企業職場霸凌管理平台</title>
     <meta
       name="description"
-      content="宸鑑協助企業依《性別平等工作法》與《職業安全衛生法》，建立職場霸凌、性騷擾與不法侵害的受理、調查、留痕與改善流程。"
+      content="職場事件處理沒有流程，可能面臨罰鍰、公開違法資訊與程序重做。宸鑑協助企業管理職場霸凌、性騷擾與不法侵害案件。"
     />
     <meta property="og:title" content="宸鑑｜企業職場霸凌管理平台" />
-    <meta property="og:description" content="協助企業將職場事件處理從零散回應，轉成可追蹤、可回溯、可改善的治理流程。" />
+    <meta
+      property="og:description"
+      content="申訴來了，你拿得出完整紀錄嗎？用宸鑑把受理、調查、時限與改善留在同一條證據鏈。"
+    />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://inspect.chenchengtech.com/" />
     <link rel="canonical" href="https://inspect.chenchengtech.com/" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@600;700;900&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
+    <a class="skip-link" href="#content">跳至主要內容</a>
     <header class="site-header" data-nav>
-      <a class="brand" href="#top" aria-label="回到首頁">
-        <img class="brand-logo" src="assets/brand/cheninspect-logo.png" alt="" />
+      <a class="brand" href="#top" aria-label="宸鑑首頁">
+        <img src="assets/brand/cheninspect-logo.png" alt="" />
         <span>
           <strong>宸鑑</strong>
-          <small class="brand-tagline">企業職場霸凌管理平台</small>
+          <small>企業職場霸凌管理平台</small>
         </span>
       </a>
-      <button class="nav-toggle" type="button" aria-label="開啟導覽" aria-expanded="false" data-nav-toggle>
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-label="開啟導覽"
+        aria-expanded="false"
+        data-nav-toggle
+      >
         <span></span>
         <span></span>
       </button>
       <nav class="nav-links" aria-label="主導覽" data-nav-menu>
-        <a href="#new-law-intro">7/1 新制</a>
-        <a href="#features">核心功能</a>
-        <a href="#solution">處理流程</a>
-        <a href="#services">服務項目</a>
-        <a href="#scenarios">三大事件</a>
-        <a href="#compliance">法定時限</a>
-        <a href="#security">資料保護</a>
+        <a href="#law">法規罰鍰</a>
+        <a href="#gaps">企業風險</a>
+        <a href="#features">宸鑑系統功能</a>
+        <a href="#pricing">方案費用</a>
         <a href="#faq">常見問題</a>
-        <a href="#contact">聯絡我們</a>
-        <a class="nav-cta" href="#contact">聯絡了解</a>
+        <a
+          class="nav-action"
+          href="#contact"
+          data-topic-select="預約宸鑑實機展示"
+        >
+          預約系統展示
+        </a>
       </nav>
     </header>
 
-    <main id="top">
-
-      <!-- ── Hero ── -->
-      <section class="hero">
-        <div class="hero-copy">
-          <p class="signature">法遵，是起點。信任，才是終點。</p>
-          <h1 class="hero-product-name"><span class="nobr">企業職場霸凌</span><span class="nobr">管理平台</span></h1>
-          <p class="hero-headline">依規定建立受理、調查、改善流程</p>
-          <div class="accent-chips hero-scope-chips" aria-label="適用事件類型">
-            <span>職場霸凌</span>
-            <span>性騷擾</span>
-            <span>不法侵害</span>
-          </div>
-          <p class="hero-lede">
-            依《性別平等工作法》與《職業安全衛生法》，企業須建立受理、調查、留痕與改善的內部流程。宸鑑協助整理上述節點與紀錄。
+    <main id="content">
+      <section class="hero" id="top">
+        <figure class="hero-image" aria-hidden="true">
+          <img src="assets/website/hero-glass-corridor.jpg" alt="" />
+        </figure>
+        <div class="hero-main">
+          <p class="kicker">不法侵害 ‧ 性騷擾 ‧ 職場霸凌管理系統</p>
+          <h1>
+            企業最安心的選擇
+            <br />
+            <em>宸鑑職場霸凌管理平台</em>
+          </h1>
+          <p class="hero-lead">案件全程可追溯，企業風險更可控！</p>
+          <p class="hero-copy">
+            2026.7.1
+            職場霸凌防治新制已正式上路，企業每收到一封申訴信，可能同時影響法遵、勞資、個資的處理與商譽風險。宸鑑推出企業職場霸凌管理平台，把權限、受理、調查、改善、追蹤與歸檔，整理成一條可以追溯的案件歷程。
           </p>
-          <div class="hero-actions" aria-label="主要行動">
-            <a class="button primary" href="#contact">聯絡了解</a>
-            <a class="button secondary" href="#new-law-intro">查看 7/1 新制要求</a>
+          <div class="button-row">
+            <a
+              class="button button-primary"
+              href="#contact"
+              data-topic-select="導入宸鑑評估"
+            >
+              申訴流程免費健檢
+            </a>
+            <a class="text-link" href="#product">查看實機畫面</a>
           </div>
         </div>
-        <div class="hero-visual" aria-label="職場事件治理流程示意">
-          <img
-            src="assets/website/hero-glass-corridor.jpg"
-            alt="透明玻璃會議空間與企業治理路徑"
-            class="hero-photo"
-          />
-          <div class="crystal-orb orb-one" aria-hidden="true"></div>
-          <div class="crystal-orb orb-two" aria-hidden="true"></div>
-          <div class="hero-glass-panel">
-            <span class="card-label">處理節點</span>
-            <strong>案件處理進度</strong>
-            <div class="glass-progress" aria-hidden="true"><i></i></div>
-            <div class="glass-flow" aria-label="案件流程節點">
-              <span>受理</span>
-              <span>分類</span>
-              <span>調查</span>
-              <span>改善</span>
+        <aside
+          class="hero-aside hero-penalty"
+          aria-label="職場霸凌違規罰鍰風險"
+        >
+          <div class="penalty-alert">
+            <span class="alert-dot"></span>
+            <span>2026.7.1 新制已正式施行</span>
+          </div>
+
+          <p class="penalty-eyebrow">企業職場霸凌防治義務</p>
+
+          <div class="penalty-number">
+            <span class="penalty-prefix">最高罰鍰</span>
+
+            <div class="penalty-amount">
+              <strong data-text="300">300</strong>
+              <span>萬</span>
             </div>
+
+            <p>
+              並非「收到申訴才有風險」
+              <br />
+              <b>處理程序出錯，才是真正的風險。</b>
+            </p>
           </div>
-          <div class="hero-case-card">
-            <span>CASE-0817</span>
-            <strong>已留存處理依據</strong>
-            <p>案件已完成 5 個處理節點，歷程可回頭查驗</p>
+
+          <div class="penalty-divider"></div>
+
+          <div class="penalty-warning">
+            <span>逾期</span>
+            <span>程序瑕疵</span>
+            <span>紀錄不全</span>
+            <span>改善未落實</span>
           </div>
-        </div>
+
+          <a href="#law" class="penalty-link">
+            查看企業可能承擔的法律風險
+            <span aria-hidden="true">↘</span>
+          </a>
+
+          <small class="penalty-disclaimer">
+            * 5–300 萬元罰鍰適用於特定違法並導致職業病或工作相關疾病等法定情形，
+            非所有職場霸凌案件均適用最高額。
+          </small>
+        </aside>
       </section>
 
-      <!-- ── 7/1 新制 ── -->
-      <section class="section new-law-intro" id="new-law-intro">
-        <article class="policy-doc new-law-intro-card" aria-label="職場霸凌防治法規施行摘要">
-          <header class="policy-doc-header">
-            <p class="policy-doc-kicker">法規施行摘要</p>
-            <dl class="policy-doc-meta">
-              <div><dt>施行日期</dt><dd>2026 年 7 月 1 日</dd></div>
-              <div><dt>法規依據</dt><dd>《職業安全衛生法》第 22-1 條</dd></div>
-            </dl>
-            <h2>職場霸凌防治措施 — 依企業規模之義務摘要</h2>
-          </header>
-          <div class="policy-doc-layout">
-            <aside class="policy-doc-col policy-doc-col--visual" aria-label="調查報告與程序紀錄示意">
-              <figure class="policy-doc-figure policy-doc-figure--report">
-                <div class="policy-report-visual" role="img" aria-label="調查報告與程序紀錄示意">
-                  <div class="policy-report-stack">
-                    <div class="policy-report-sheet policy-report-sheet--back" aria-hidden="true"></div>
-                    <article class="policy-report-sheet policy-report-sheet--main">
-                      <header class="policy-report-head">
-                        <p class="policy-report-kicker">內部文件 · 限閱</p>
-                        <p class="policy-report-org">職場霸凌事件調查</p>
-                        <h4 class="policy-report-title">調查報告書</h4>
-                        <dl class="policy-report-meta">
-                          <div><dt>案號</dt><dd>BL-2026-0412</dd></div>
-                          <div><dt>完成日</dt><dd>2026/06/18</dd></div>
-                        </dl>
-                      </header>
-                      <div class="policy-report-body">
-                        <section class="policy-report-block">
-                          <h5>一、受理經過</h5>
-                          <span class="policy-report-line"></span>
-                          <span class="policy-report-line policy-report-line--short"></span>
-                        </section>
-                        <section class="policy-report-block">
-                          <h5>二、調查事實</h5>
-                          <span class="policy-report-line"></span>
-                          <span class="policy-report-line"></span>
-                          <span class="policy-report-line policy-report-line--medium"></span>
-                        </section>
-                        <section class="policy-report-block">
-                          <h5>三、改善措施</h5>
-                          <span class="policy-report-line"></span>
-                          <span class="policy-report-line policy-report-line--short"></span>
-                        </section>
-                      </div>
-                      <footer class="policy-report-foot">
-                        <span class="policy-report-stamp">已封存</span>
-                        <span class="policy-report-pages">共 12 頁</span>
-                      </footer>
-                    </article>
-                  </div>
-                </div>
-                <figcaption>調查報告與程序紀錄（示意）</figcaption>
-              </figure>
-            </aside>
-            <div class="policy-doc-col policy-doc-col--text">
-              <div class="policy-doc-body">
-                <p class="policy-doc-lede">
-                  自 2026 年 7 月 1 日起，企業須依規模設置申訴管道、訂定書面規範，並留存受理、調查、審議/申復與改善各程序紀錄。
-                </p>
-                <section class="policy-doc-section policy-doc-section--process">
-                  <h3>一、須留存之程序</h3>
-                  <ol class="policy-doc-flow-chart" aria-label="須留存程序流程">
-                    <li><span>01</span><strong>受理</strong></li>
-                    <li><span>02</span><strong>調查</strong></li>
-                    <li><span>03</span><strong>審議/申復</strong></li>
-                    <li><span>04</span><strong>改善</strong></li>
-                  </ol>
-                </section>
-                <section class="policy-doc-section policy-doc-section--obligations">
-                  <h3>二、依企業規模之義務</h3>
-                  <table class="policy-doc-table">
-                    <thead>
-                      <tr>
-                        <th scope="col">企業規模</th>
-                        <th scope="col">義務事項</th>
-                      </tr>
-                    </thead>
-                    <tbody>
-                      <tr><td>10 人以上</td><td>設置申訴管道</td></tr>
-                      <tr><td>30 人以上</td><td>公開書面規範</td></tr>
-                      <tr><td>100 人以上</td><td>需有調查小組</td></tr>
-                      <tr><td>各規模</td><td>留存受理至改善之程序紀錄</td></tr>
-                    </tbody>
-                  </table>
-                </section>
-              </div>
+      <section class="section law-section" id="law">
+        <header class="section-header law-intro" data-reveal>
+          <p class="law-summary-label">自2026年7月1日起</p>
+          <h2>三類事件，都必須建立正式處理程序</h2>
+          <p>
+            企業須依規模設置申訴管道、訂定書面規範，
+            <br />
+            並留存受理、調查、審議/申復與改善等程序紀錄。以下為企業常見的法規責任與罰鍰條件，
+            <br />
+            實際適用仍須依企業規模、違反義務、改善情形及主管機關個案認定為準。
+          </p>
+        </header>
+        <div
+          class="penalty-board responsibility-board"
+          aria-label="三類職場事件主要罰鍰風險"
+        >
+          <article class="responsibility-card" tabindex="0">
+            <div class="responsibility-meta">
+              <span>性別平等工作法</span>
+              <cite>第13、38-1條</cite>
             </div>
+            <h3>工作場所性騷擾</h3>
+            <div class="responsibility-rule">
+              <p>
+                未依企業規模設置申訴管道、訂定防治措施，或知悉事件後未採取立即有效的糾正及補救措施
+              </p>
+              <strong>
+                <b>1 萬</b>
+                <i>–</i>
+                <b>100 萬元</b>
+              </strong>
+              <small>
+                依違反義務不同，分別可能適用1–10萬、2–30萬或2–100萬元
+              </small>
+            </div>
+          </article>
+          <article class="responsibility-card" tabindex="0">
+            <div class="responsibility-meta">
+              <span>職業安全衛生法</span>
+              <cite>第6、43、45條</cite>
+            </div>
+            <h3>職場不法侵害</h3>
+            <div class="responsibility-rule">
+              <p>未採取必要防治措施，經通知限期改善仍未改善</p>
+              <strong>
+                <b>3 萬</b>
+                <i>–</i>
+                <b>75 萬元</b>
+              </strong>
+            </div>
+            <div class="responsibility-rule is-severe">
+              <p>違反相關義務，並導致職業病或工作相關疾病</p>
+              <strong>
+                <b>5 萬</b>
+                <i>–</i>
+                <b>300 萬元</b>
+              </strong>
+            </div>
+          </article>
+          <article class="responsibility-card is-bullying" tabindex="0">
+            <div class="responsibility-meta">
+              <span>職業安全衛生法</span>
+              <cite>第22-1、43、45、46條</cite>
+            </div>
+            <h3>職場霸凌</h3>
+            <div class="responsibility-rule">
+              <p>30人以上未訂定並公開防治措施、申訴及懲處規範</p>
+              <strong>
+                <b>3 萬</b>
+                <i>–</i>
+                <b>75 萬元</b>
+              </strong>
+            </div>
+            <div class="responsibility-rule is-severe">
+              <p>違反相關義務，並導致職業病或工作相關疾病</p>
+              <strong>
+                <b>5 萬</b>
+                <i>–</i>
+                <b>300 萬元</b>
+              </strong>
+            </div>
+            <div class="responsibility-rule">
+              <p>最高負責人經主管機關認定有職場霸凌行為</p>
+              <strong>
+                <b>1 萬</b>
+                <i>–</i>
+                <b>100 萬元</b>
+              </strong>
+            </div>
+          </article>
+        </div>
+        <article
+          class="law-control-map"
+          id="deadlines"
+          aria-label="企業規模義務與職場霸凌案件期限摘要"
+          data-reveal
+        >
+          <header class="control-map-heading">
+            <h3>
+              從受理到改善，
+              <br />
+              每個步驟都有不同的法定期限。
+            </h3>
+          </header>
+          <section class="control-lifecycle">
+            <ol class="legal-flow">
+              <li>
+                <strong>受理</strong>
+                <small>確認申訴與起算日</small>
+              </li>
+              <li>
+                <strong>調查</strong>
+                <small>小組、迴避與事證</small>
+              </li>
+              <li>
+                <strong>審議／申復</strong>
+                <small>決定、依據與通知</small>
+              </li>
+              <li>
+                <strong>改善</strong>
+                <small>措施與後續追蹤</small>
+              </li>
+            </ol>
+          </section>
+          <div class="control-map-grid">
+            <section class="control-obligations">
+              <h4>程序制度與期限依企業規模而有不同</h4>
+              <div class="obligation-cards">
+                <article>
+                  <header>
+                    <span>企業規模</span>
+                    <h5>未滿 30 人</h5>
+                  </header>
+                  <dl>
+                    <div>
+                      <dt>主要制度義務</dt>
+                      <dd>
+                        10 人以上應設置申訴管道，
+                        <br />
+                        並於工作場所公開揭示。
+                      </dd>
+                    </div>
+                    <div>
+                      <dt>處理期限</dt>
+                      <dd>
+                        接獲申訴翌日起 3 個月內作成決定；
+                        <br />
+                        必要時得延長 1 個月。
+                      </dd>
+                    </div>
+                  </dl>
+                </article>
+                <article>
+                  <header>
+                    <span>企業規模</span>
+                    <h5>30–99 人</h5>
+                  </header>
+                  <dl>
+                    <div>
+                      <dt>主要制度義務</dt>
+                      <dd>訂定防治措施、申訴及懲處規範，並公開揭示。</dd>
+                    </div>
+                    <div>
+                      <dt>處理期限</dt>
+                      <dd>
+                        接獲申訴翌日起 4 個月內作成決定；
+                        <br />
+                        必要時得延長 1 個月。
+                      </dd>
+                    </div>
+                  </dl>
+                </article>
+                <article>
+                  <header>
+                    <span>企業規模</span>
+                    <h5>100 人以上</h5>
+                  </header>
+                  <dl>
+                    <div>
+                      <dt>主要制度義務</dt>
+                      <dd>
+                        調查小組至少 3 人；
+                        <br />
+                        外部專業人士至少 1/2，任一性別至少 1/3。
+                      </dd>
+                    </div>
+                    <div>
+                      <dt>處理期限</dt>
+                      <dd>依下方六個主要期限節點辦理。</dd>
+                    </div>
+                  </dl>
+                </article>
+                <aside class="obligation-shared">
+                  <strong>所有規模共同要求</strong>
+                  <p>
+                    預防、申訴、協調、調查與申復等執行紀錄應留存 3 年；案件結束後仍須持續追蹤改善。
+                  </p>
+                </aside>
+              </div>
+            </section>
+            <section class="control-deadlines">
+              <div class="control-section-heading">
+                <h4>以下為 100 人以上雇主的法定期限</h4>
+              </div>
+              <div class="deadline-ledger">
+                <article tabindex="0">
+                  <span>接獲申訴後</span>
+                  <h3>決定是否受理</h3>
+                  <div class="deadline-value">
+                    <strong>
+                      <b>10</b>
+                      個工作日內
+                    </strong>
+                  </div>
+                </article>
+                <article tabindex="0">
+                  <span>受理翌日起</span>
+                  <h3>登錄系統</h3>
+                  <div class="deadline-value">
+                    <strong>
+                      <b>7</b>
+                      個工作日內
+                    </strong>
+                  </div>
+                </article>
+                <article tabindex="0">
+                  <span>受理申訴日起</span>
+                  <h3>組成調查小組</h3>
+                  <div class="deadline-value">
+                    <strong>
+                      <b>15</b>
+                      個工作日內
+                    </strong>
+                  </div>
+                </article>
+                <article tabindex="0">
+                  <span>小組成立翌日起</span>
+                  <h3>完成調查報告</h3>
+                  <div class="deadline-value">
+                    <strong>
+                      <b>2</b>
+                      個月內
+                    </strong>
+                    <small>必要時延長 1 個月</small>
+                  </div>
+                </article>
+                <article tabindex="0">
+                  <span>調查報告完成日起</span>
+                  <h3>作成決定</h3>
+                  <div class="deadline-value">
+                    <strong>
+                      <b>1</b>
+                      個月內
+                    </strong>
+                  </div>
+                </article>
+                <article tabindex="0">
+                  <span>作成決定日起</span>
+                  <h3>通知並登錄</h3>
+                  <div class="deadline-value">
+                    <strong>
+                      <b>10</b>
+                      個工作日內
+                    </strong>
+                  </div>
+                </article>
+              </div>
+            </section>
           </div>
-          <footer class="policy-doc-footnote">
-            本摘要依現行條文整理。正式適用以主管機關公布及最新修正文字為準。
-          </footer>
+          <p class="legal-note">
+            以上依《職場霸凌防治措施準則》整理；實際適用仍應依最新法規、企業規模與個案情況判斷。
+          </p>
         </article>
       </section>
 
-      <!-- ── 問題 + 風險（合併） ── -->
-      <section class="section problems" id="problems">
-        <div class="section-heading narrow">
-          <p class="eyebrow">收到申訴後</p>
-          <h2>企業必須能完整說明<span class="nobr">處理過程</span></h2>
-          <p>未落實受理、調查、文件與改善流程，是常見的程序缺口與法規風險來源。</p>
+      <section class="section gaps" id="gaps">
+        <header class="section-header compact" data-reveal>
+          <h2>收到申訴後，企業會遇到什麼風險？</h2>
+        </header>
+        <div class="issue-list" data-reveal>
+          <article tabindex="0">
+            <h3>案件流浪無人交接</h3>
+            <p>
+              申訴案件散落在信箱、紙本或個人電腦，
+              <br />
+              受理時間持續流失，卻無人正式負責，法定期限也不會等人。
+            </p>
+            <div class="issue-solution">
+              <strong>
+                宸鑑
+                <br />
+                幫你
+              </strong>
+              <span>
+                統一收案、建立案件起點、分派負責人，
+                <br />
+                讓每件申訴從收到當下就完整建檔。
+              </span>
+            </div>
+          </article>
+          <article tabindex="0">
+            <h3>保護措施慢了一步</h3>
+            <p>
+              案件還在判斷是否受理，雙方卻持續接觸。
+              <br />
+              排班、座位或關係沒有即時調整，衝突與二次傷害可能繼續擴大。
+            </p>
+            <div class="issue-solution">
+              <strong>
+                宸鑑
+                <br />
+                幫你
+              </strong>
+              <span>
+                立案後即建立當事人保護任務，
+                <br />
+                並紀錄措施內容、負責人、執行與追蹤。
+              </span>
+            </div>
+          </article>
+          <article tabindex="0">
+            <h3>案件分類錯誤，影響後續執行</h3>
+            <p>
+              職場霸凌、性騷擾與職場不法侵害可能同時出現在同一事件中，
+              <br />
+              若一開始分類錯誤，受理窗口、調查方式與處理期限都可能跟著錯置。
+            </p>
+            <div class="issue-solution">
+              <strong>
+                宸鑑
+                <br />
+                幫你
+              </strong>
+              <span>
+                依事件情境進行分類與流程分流，
+                <br />
+                讓不同程序分開管理、交叉追蹤。
+              </span>
+            </div>
+          </article>
+          <article tabindex="0">
+            <h3>調查缺少紀錄，無法證明程序</h3>
+            <p>
+              迴避、訪談、事證、調查成員與決定依據缺少紀錄，
+              <br />
+              即使企業確實處理過，事後仍可能無法證明程序完整。
+            </p>
+            <div class="issue-solution">
+              <strong>
+                宸鑑
+                <br />
+                幫你
+              </strong>
+              <span>
+                把調查成員、利益迴避、訪談、文件版本
+                <br />
+                與決定依據集中留存。
+              </span>
+            </div>
+          </article>
+          <article tabindex="0">
+            <h3>個資外洩與信任危機</h3>
+            <p>
+              申訴內容、醫療資訊與訪談證據無系統歸納，一旦被不相關人員看到，
+              <br />
+              可能造成二次傷害、個資外洩與內部信任危機。
+            </p>
+            <div class="issue-solution">
+              <strong>
+                宸鑑
+                <br />
+                幫你
+              </strong>
+              <span>
+                依案件角色限制可見內容與操作範圍，
+                <br />
+                並將使用者查看、更新與下載行為等留下紀錄。
+              </span>
+            </div>
+          </article>
+          <article tabindex="0">
+            <h3>被申訴人為最高主管</h3>
+            <p>
+              當被申訴人掌握公司權力與資源，內部人員可能不敢受理或調查。
+              <br />
+              勞工也可能直接向地方主管機關申訴，公司直到收到外部通知才知道事件已進入程序，導致期限內無法妥善處理。
+            </p>
+            <div class="issue-solution">
+              <strong>
+                宸鑑
+                <br />
+                幫你
+              </strong>
+              <span>
+                系統預先建立獨立申訴入口、權限邊界
+                <br />
+                與可對外交付的完整處理紀錄。
+              </span>
+            </div>
+          </article>
+          <article tabindex="0">
+            <h3>申訴後，員工遭報復</h3>
+            <p>
+              申訴人或協助調查者在事件後遭到調職、減少排班、考績下降
+              <br />
+              或被排除於工作之外，可能衍生新的勞資與報復爭議。
+            </p>
+            <div class="issue-solution">
+              <strong>
+                宸鑑
+                <br />
+                幫你
+              </strong>
+              <span>
+                系統持續記錄保護措施、人員異動與後續追蹤，
+                <br />
+                讓每項管理決定都有時間與依據可供查驗。
+              </span>
+            </div>
+          </article>
+          <article tabindex="0">
+            <h3>案件結案，卻無改善</h3>
+            <p>
+              調查完成、通知寄出後就把案件關閉，但排班調整、主管訓練、環境改善與後續關懷仍無人負責。
+            </p>
+            <div class="issue-solution">
+              <strong>
+                宸鑑
+                <br />
+                幫你
+              </strong>
+              <span>
+                系統結案前將會逐項檢核改善措施，
+                <br />
+                設定負責同仁與追蹤日期，未完成事項將持續列管。
+              </span>
+            </div>
+          </article>
         </div>
-        <div class="problem-grid">
-          <article class="problem-card problem-card--improve">
-            <header class="problem-card-head">
-              <span class="problem-card-topic">受理</span>
-              <span class="problem-card-flag">需改善</span>
-            </header>
-            <h3>受理紀錄分散</h3>
-            <p>紀錄散在信件、訊息與個人筆記，難以集中回查。</p>
-          </article>
-          <article class="problem-card problem-card--improve">
-            <header class="problem-card-head">
-              <span class="problem-card-topic">進度</span>
-              <span class="problem-card-flag">需改善</span>
-            </header>
-            <h3>進度靠人工提醒</h3>
-            <p>節點不易掌握，法定時限容易延宕。</p>
-          </article>
-          <article class="problem-card problem-card--risk">
-            <header class="problem-card-head">
-              <span class="problem-card-topic">權限</span>
-              <span class="problem-card-flag problem-card-flag--risk">風險</span>
-            </header>
-            <h3>敏感資料擴散</h3>
-            <p>調查資料未依角色限閱，權限界線不明。</p>
-          </article>
-          <article class="problem-card problem-card--improve">
-            <header class="problem-card-head">
-              <span class="problem-card-topic">文件</span>
-              <span class="problem-card-flag">需改善</span>
-            </header>
-            <h3>文件難以回溯</h3>
-            <p>調查與決策文件分散，歷程不易一次回查。</p>
-          </article>
-          <article class="problem-card problem-card--gap">
-            <header class="problem-card-head">
-              <span class="problem-card-topic">改善</span>
-              <span class="problem-card-flag problem-card-flag--gap">缺口</span>
-            </header>
-            <h3>改善缺少追蹤</h3>
-            <p>結案後停止追蹤，後續改善結果缺乏紀錄。</p>
-          </article>
-        </div>
+      </section>
 
-        <!-- 罰鍰風險 -->
-        <div class="risk-panel">
-          <div class="risk-heading">
-            <p class="eyebrow">法規責任摘要</p>
-            <h3>三類事件均須建立正式處理程序</h3>
-            <p>以下為常見法規責任摘要；實際適用仍須依個案情節與主管機關認定為準。</p>
-          </div>
-          <div class="risk-grid">
-            <article>
-              <span class="risk-law">性別平等工作法</span>
-              <h4>工作場所性騷擾</h4>
-              <strong class="risk-fine">1 萬 - 100 萬元</strong>
-              <p>未建立防治、申訴與處置機制，或未採取必要處置，依情節可能受罰。</p>
-              <span class="risk-cite">第 13、38-1 條</span>
-            </article>
-            <article>
-              <span class="risk-law">職業安全衛生法</span>
-              <h4>職場不法侵害</h4>
-              <ul class="risk-fine-list" aria-label="職場不法侵害罰鍰區間">
-                <li>
-                  <span class="risk-fine-label">未建立申訴調查程序，經通知未改善（第 45 條）</span>
-                  <strong class="risk-fine risk-fine--tier">3 萬 - 75 萬元</strong>
-                </li>
-                <li>
-                  <span class="risk-fine-label">疏失導致職業病或工作相關疾病（第 43 條）</span>
-                  <strong class="risk-fine risk-fine--tier">5 萬 - 300 萬元</strong>
-                </li>
-              </ul>
-              <span class="risk-cite">第 6、43、45 條</span>
-            </article>
-            <article>
-              <span class="risk-law">職業安全衛生法</span>
-              <h4>職場霸凌</h4>
-              <ul class="risk-fine-list" aria-label="職場霸凌罰鍰區間">
-                <li>
-                  <span class="risk-fine-label">30 人以上未訂書面規範（第 45 條）</span>
-                  <strong class="risk-fine risk-fine--tier">3 萬 - 75 萬元</strong>
-                </li>
-                <li>
-                  <span class="risk-fine-label">疏失導致職業病或工作相關疾病（第 43 條）</span>
-                  <strong class="risk-fine risk-fine--tier">5 萬 - 300 萬元</strong>
-                </li>
-                <li>
-                  <span class="risk-fine-label">最高負責人霸凌行為（第 46 條）</span>
-                  <strong class="risk-fine risk-fine--tier">1 萬 - 100 萬元</strong>
-                </li>
-              </ul>
-              <span class="risk-cite">第 22-1、43、45、46 條</span>
-            </article>
-          </div>
-          <p class="risk-reference">
-            依據《性別平等工作法》第 13、38-1 條及《職業安全衛生法》第 6、22-1、43、45、46 條摘要整理。
+      <section class="section process" id="features">
+        <div class="process-fixed-bg" aria-hidden="true"></div>
+        <header class="section-header compact" data-reveal>
+          <h2>
+            收到申訴後，
+            <br />
+            宸鑑會陪企業完成每個重要步驟。
+          </h2>
+          <p>
+            宸鑑將受理、調查、改善到結案結合成一套完整流程，讓每個階段的流程與期限都一目了然。
           </p>
-        </div>
-      </section>
-
-      <!-- ── 宸鑑能做什麼 ── -->
-      <section class="section features" id="features">
-        <div class="section-heading narrow">
-          <p class="eyebrow">宸鑑核心功能</p>
-          <h2>從收案到改善，每一步都在<span class="nobr">系統裡</span></h2>
-          <p>宸鑑把職場事件處理整合成一套可執行、可追蹤、可保存的流程系統，不再依賴零散工具與個人記憶。</p>
-        </div>
-        <div class="features-grid">
-
-          <article class="feature-card">
-            <div class="feature-icon feature-icon--intake" aria-hidden="true"></div>
-            <div class="feature-body">
-              <span class="feature-index">01</span>
+        </header>
+        <ol class="process-list" data-reveal>
+          <li>
+            <span class="process-no">收</span>
+            <div>
+              <p class="process-phase">INTAKE</p>
               <h3>事件受理</h3>
-              <p>統一收案入口，建立案件基本資料、事件分類、當事人資訊與受理狀態，讓每件事都有正式起點。</p>
             </div>
-          </article>
-
-          <article class="feature-card">
-            <div class="feature-icon feature-icon--review" aria-hidden="true"></div>
-            <div class="feature-body">
-              <span class="feature-index">02</span>
-              <h3>審查與立案判斷</h3>
-              <p>支援初步審查，判斷是否立案、補件、轉辦或不受理，並留下判斷依據，讓每個決定都有紀錄可查。</p>
+            <div class="process-copy">
+              <p>
+                統一收案入口，建立案件基本資料、事件分類、當事人資訊與受理狀態。
+              </p>
+              <strong>
+                宸鑑：集中管理申訴的案件資料，讓每件案件都有清楚、可追溯的正式起點。
+              </strong>
             </div>
-          </article>
+          </li>
 
-          <article class="feature-card">
-            <div class="feature-icon feature-icon--investigation" aria-hidden="true"></div>
-            <div class="feature-body">
-              <span class="feature-index">03</span>
+          <li>
+            <span class="process-no">審</span>
+            <div>
+              <p class="process-phase">REVIEW</p>
+              <h3>審查與立案</h3>
+            </div>
+            <div class="process-copy">
+              <p>進行初步審查，記錄立案、補件、轉辦或不受理結果及判斷依據。</p>
+              <strong>
+                宸鑑：完整留下審查過程與決策紀錄，讓每個判斷都有依據可查。
+              </strong>
+            </div>
+          </li>
+
+          <li>
+            <span class="process-no">查</span>
+            <div>
+              <p class="process-phase">INVESTIGATION</p>
               <h3>調查流程管理</h3>
-              <p>管理調查準備、委員安排、利益迴避聲明、訪談紀錄、會議與調查報告，讓調查過程有脈絡可循。</p>
             </div>
-          </article>
+            <div class="process-copy">
+              <p>
+                管理調查小組、利益迴避、訪談紀錄、會議、事證附件與調查報告。
+              </p>
+              <strong>
+                宸鑑：集中保存調查歷程與重要文件，讓整個程序清楚可追溯。
+              </strong>
+            </div>
+          </li>
 
-          <article class="feature-card">
-            <div class="feature-icon feature-icon--improvement" aria-hidden="true"></div>
-            <div class="feature-body">
-              <span class="feature-index">04</span>
+          <li>
+            <span class="process-no">改</span>
+            <div>
+              <p class="process-phase">IMPROVEMENT</p>
               <h3>改善與追蹤</h3>
-              <p>將改善措施、負責人、期限、執行狀態與後續追蹤全部納入管理，不讓改善停在紙上。</p>
             </div>
-          </article>
+            <div class="process-copy">
+              <p>
+                設定改善措施、負責人、完成期限與執行狀態，持續追蹤後續結果。
+              </p>
+              <strong>
+                宸鑑：讓改善不只停留在結案文件，而是持續追蹤到真正完成。
+              </strong>
+            </div>
+          </li>
 
-          <article class="feature-card">
-            <div class="feature-icon feature-icon--archive" aria-hidden="true"></div>
-            <div class="feature-body">
-              <span class="feature-index">05</span>
+          <li>
+            <span class="process-no">存</span>
+            <div>
+              <p class="process-phase">RECORDS</p>
               <h3>歷程與文件保存</h3>
-              <p>完整保留案件時間軸、操作紀錄、通知紀錄、附件與版本，方便查詢、交接與稽核。</p>
             </div>
-          </article>
+            <div class="process-copy">
+              <p>完整保存案件時間軸、通知紀錄、操作歷程、附件與文件版本。</p>
+              <strong>
+                宸鑑：將分散的案件資料集中留存，方便日後查詢、交接與稽核。
+              </strong>
+            </div>
+          </li>
 
-          <article class="feature-card">
-            <div class="feature-icon feature-icon--permission" aria-hidden="true"></div>
-            <div class="feature-body">
-              <span class="feature-index">06</span>
+          <li>
+            <span class="process-no">權</span>
+            <div>
+              <p class="process-phase">ACCESS</p>
               <h3>權限與角色控管</h3>
-              <p>依 HR、主管、調查委員、外部委員等不同角色設定可見範圍，敏感資訊不外流。</p>
             </div>
-          </article>
+            <div class="process-copy">
+              <p>
+                依
+                HR、主管、調查委員與外部委員等角色設定不同資料查看與操作範圍。
+              </p>
+              <strong>
+                宸鑑：隔離敏感案件資訊，降低無關人員接觸與資料外流風險。
+              </strong>
+            </div>
+          </li>
 
-          <article class="feature-card feature-card--wide">
-            <div class="feature-icon feature-icon--dashboard" aria-hidden="true"></div>
-            <div class="feature-body">
-              <span class="feature-index">07</span>
-              <h3>狀態儀表板與統計分析</h3>
-              <p>讓管理者掌握案件數、處理階段、逾期事項、事件類型分布、處理時間與改善趨勢，一眼掌握全局。</p>
+          <li>
+            <span class="process-no">析</span>
+            <div>
+              <p class="process-phase">INSIGHTS</p>
+              <h3>儀表板與統計分析</h3>
             </div>
-            <div class="feature-visual" aria-hidden="true">
-              <span></span><span></span><span></span><span></span><span></span>
+            <div class="process-copy">
+              <p>
+                掌握案件數量、處理階段、逾期事項、事件類型、處理時間與改善趨勢。
+              </p>
+              <strong>
+                宸鑑：將案件進度與風險集中呈現，讓管理者一眼掌握整體狀況。
+              </strong>
             </div>
-          </article>
+          </li>
+        </ol>
 
+        <div class="product-proof-scroll">
+          <div class="product-proof" aria-label="宸鑑案件十階段流程">
+            <span>
+              <b>01</b>
+              <i>申訴建檔</i>
+            </span>
+            <span>
+              <b>02</b>
+              <i>待受理</i>
+            </span>
+            <span>
+              <b>03</b>
+              <i>受理審查</i>
+            </span>
+            <span>
+              <b>04</b>
+              <i>前置處理</i>
+            </span>
+            <span>
+              <b>05</b>
+              <i>成立調查小組</i>
+            </span>
+            <span>
+              <b>06</b>
+              <i>立案調查</i>
+            </span>
+            <span>
+              <b>07</b>
+              <i>結果審議</i>
+            </span>
+            <span>
+              <b>08</b>
+              <i>改善執行</i>
+            </span>
+            <span>
+              <b>09</b>
+              <i>追蹤改善</i>
+            </span>
+            <span>
+              <b>10</b>
+              <i>結案</i>
+            </span>
+          </div>
         </div>
-        <div class="features-cta">
-          <a class="button primary" href="#contact" data-topic-select="導入宸鑑評估">預約 Demo</a>
-          <p>由我們協助檢視流程並示範系統操作，約 30 分鐘。</p>
+        <div
+          class="product-showcase"
+          id="product"
+          aria-label="宸鑑系統實機畫面"
+        >
+          <div class="product-marquee" data-product-marquee data-reveal>
+            <div class="product-marquee-track">
+              <figure class="product-slide">
+                <img
+                  src="assets/product/case-board.png"
+                  alt="宸鑑全部案件看板"
+                  loading="lazy"
+                />
+                <figcaption>
+                  <span>案件全景</span>
+                  <strong>每件案件卡在哪裡，一眼看懂</strong>
+                  <p>風險、類型與目前狀態同時可見。</p>
+                </figcaption>
+              </figure>
+              <figure class="product-slide">
+                <img
+                  src="assets/product/compliance-workflow.png"
+                  alt="宸鑑單一案件合規程序"
+                  loading="lazy"
+                />
+                <figcaption>
+                  <span>程序防漏</span>
+                  <strong>完成、待辦、逾期直接標示</strong>
+                  <p>14 項合規程序不再靠人工記憶。</p>
+                </figcaption>
+              </figure>
+              <figure class="product-slide">
+                <img
+                  src="assets/product/case-closure.png"
+                  alt="宸鑑案件結案與卷宗檢核"
+                  loading="lazy"
+                />
+                <figcaption>
+                  <span>結案把關</span>
+                  <strong>文件未齊，結案前先提醒</strong>
+                  <p>改善與卷宗逐項核對，減少事後補件。</p>
+                </figcaption>
+              </figure>
+              <figure class="product-slide" aria-hidden="true">
+                <img
+                  src="assets/product/case-board.png"
+                  alt=""
+                  loading="lazy"
+                />
+                <figcaption>
+                  <span>案件全景</span>
+                  <strong>每件案件卡在哪裡，一眼看懂</strong>
+                  <p>風險、類型與目前狀態同時可見。</p>
+                </figcaption>
+              </figure>
+              <figure class="product-slide" aria-hidden="true">
+                <img
+                  src="assets/product/compliance-workflow.png"
+                  alt=""
+                  loading="lazy"
+                />
+                <figcaption>
+                  <span>程序防漏</span>
+                  <strong>完成、待辦、逾期直接標示</strong>
+                  <p>14 項合規程序不再靠人工記憶。</p>
+                </figcaption>
+              </figure>
+              <figure class="product-slide" aria-hidden="true">
+                <img
+                  src="assets/product/case-closure.png"
+                  alt=""
+                  loading="lazy"
+                />
+                <figcaption>
+                  <span>結案把關</span>
+                  <strong>文件未齊，結案前先提醒</strong>
+                  <p>改善與卷宗逐項核對，減少事後補件。</p>
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+        <div class="product-cta">
+          <div>
+            <strong>想看一件案件如何從申訴走到結案？</strong>
+            <p>預約實機展示，我們直接用案件流程帶你看，不只播放功能簡報。</p>
+          </div>
+          <a
+            class="button button-primary"
+            href="#contact"
+            data-topic-select="預約宸鑑實機展示"
+          >
+            預約實機展示
+          </a>
         </div>
       </section>
 
-      <!-- ── 處理流程 ── -->
-      <section class="section solution" id="solution">
-        <div class="split">
-          <div class="section-heading">
-            <p class="eyebrow">處理流程</p>
-            <h2>將法規要求，變成日常流程</h2>
-            <p><strong class="brand-name-highlight">宸鑑</strong>將受理、調查、保存與改善整理為可依循的節點。</p>
-            <div class="section-actions">
-              <a class="button secondary" href="#contact">了解導入方式</a>
-              <a class="button ghost" href="#faq">先看常見問題</a>
-            </div>
+      <section class="section services" id="services">
+        <header class="section-header" data-reveal>
+          <h2>
+            為什麼需要宸鑑？
+            <br />
+            只靠信箱跟表單就能搞定？
+          </h2>
+          <p>
+            告別信箱與表單的零散管理；
+            <br />
+            選擇一套能整合申訴立案建檔、受理、調查、改善與追蹤等功能，且可追溯的完善管理系統。
+          </p>
+        </header>
+        <div
+          class="comparison-table"
+          role="table"
+          tabindex="0"
+          aria-label="橫向查看一般企業信箱或表單與宸鑑比較"
+          data-reveal
+        >
+          <div class="comparison-head" role="row">
+            <span role="columnheader">關鍵重點</span>
+            <strong role="columnheader">一般企業信箱/表單</strong>
+            <strong role="columnheader">宸鑑職場霸凌管理平台</strong>
           </div>
-          <div class="solution-proof">
-            <div class="timeline-columns" aria-label="宸鑑治理流程">
-              <div class="timeline-group">
-                <p class="timeline-group-label">受理至調查</p>
-                <ol class="timeline">
-                  <li><strong>建立案件與受理紀錄</strong><span>使事件正式進入處理程序</span></li>
-                  <li><strong>分類與分派</strong><span>依事件類型進入對應處理節點</span></li>
-                  <li><strong>依節點推進調查</strong><span>將法定時限與內部流程同步整理</span></li>
-                  <li><strong>留存處理進度</strong><span>讓各步驟可查、可追蹤</span></li>
-                </ol>
-              </div>
-              <div class="timeline-group">
-                <p class="timeline-group-label">保存、通知與改善</p>
-                <ol class="timeline">
-                  <li><strong>集中保存調查與決策文件</strong><span>讓依據有固定位置可回頭查驗</span></li>
-                  <li><strong>依角色控管權限</strong><span>讓敏感資訊留在必要範圍</span></li>
-                  <li><strong>留存決定與通知紀錄</strong><span>供後續查詢與稽核使用</span></li>
-                  <li><strong>持續追蹤改善結果</strong><span>讓處理不只停在結案</span></li>
-                </ol>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- 角色分工 -->
-        <div class="solution-roles-supplement" id="roles" aria-label="各角色之程序分工">
-          <div class="solution-roles-heading">
-            <p class="eyebrow">程序分工</p>
-            <h3>各角色之程序分工</h3>
-          </div>
-          <div class="role-tabs" data-tabs>
-            <div class="tab-list" role="tablist" aria-label="角色價值">
-              <button type="button" role="tab" aria-selected="true" data-tab="hr">給 HR</button>
-              <button type="button" role="tab" aria-selected="false" data-tab="manager">給管理者</button>
-              <button type="button" role="tab" aria-selected="false" data-tab="employee">給員工</button>
-              <button type="button" role="tab" aria-selected="false" data-tab="company">給企業</button>
-            </div>
-            <div class="tab-panel is-active" data-panel="hr">
-              <h4>HR 可依流程受理與留存</h4>
-              <p>受理、分派、調查與文件整理都有固定節點，不必再只靠記憶追進度。</p>
-              <ul class="role-points">
-                <li>案件進度可被看見</li>
-                <li>文件與調查紀錄集中保存</li>
-                <li>查詢時可出示紀錄</li>
-              </ul>
-            </div>
-            <div class="tab-panel" data-panel="manager">
-              <h4>管理者可掌握處理進度</h4>
-              <p>不只看結案，也看調查是否進行、改善是否落地。</p>
-              <ul class="role-points">
-                <li>可掌握案件目前進度</li>
-                <li>可追蹤調查與改善執行情況</li>
-                <li>需要介入時有一致依據</li>
-              </ul>
-            </div>
-            <div class="tab-panel" data-panel="employee">
-              <h4>員工可確認已正式受理</h4>
-              <p>申訴被收到後，員工可知道後續已有受理與回應安排。</p>
-              <ul class="role-points">
-                <li>知道事件已被正式接收</li>
-                <li>知道流程正在往下進行</li>
-              </ul>
-            </div>
-            <div class="tab-panel" data-panel="company">
-              <h4>企業可依紀錄回查歷程</h4>
-              <p>面對主管機關、稽核或內部查詢時，可回溯受理人員、調查時程與改善結果。</p>
-              <ul class="role-points">
-                <li>處理歷程有紀錄可查</li>
-                <li>對外對內回查歷程更完整</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- ── 服務項目 ── -->
-      <section class="section solution-services" id="services">
-        <div class="section-heading narrow">
-          <p class="eyebrow">服務項目</p>
-          <h2>不只是系統，也協助企業把制度落地</h2>
-          <p>宸鑑除了系統功能，也提供三項導入協助，讓法規要求變成企業真正能執行的程序。</p>
-        </div>
-        <div class="service-grid">
-          <article>
-            <p class="service-mini">導入前</p>
-            <h3>法規鑑別與顧問服務</h3>
-            <p>檢視企業現有申訴入口與內部處理機制，對照《職業安全衛生法》與《性別平等工作法》最新規定，整理程序、表單與權限的落差建議。</p>
+          <article role="row">
+            <h3 role="rowheader">案件起點</h3>
+            <p role="cell">
+              一封信躺在收件匣，何時正式受理、由誰負責，往往仍要另外追問。
+            </p>
+            <p role="cell">
+              <strong>收到當下就建立正式案件。</strong>
+              受理時間、承辦人、事件分類、風險等級與目前狀態集中成一筆可追溯紀錄。
+            </p>
           </article>
-          <article>
-            <p class="service-mini">導入中</p>
-            <h3>調查程序與分工導入指引</h3>
-            <p>協助 HR、管理主管在系統上落實受理、分類分派、利害關係人迴避、調查與追蹤等節點；針對 100 人以上企業，協助建立符合外部委員比例規定的調查小組權限架構。</p>
+          <article role="row">
+            <h3 role="rowheader">期限責任</h3>
+            <p role="cell">
+              靠行事曆與人工提醒，承辦交接或工作繁忙時，漏期通常到出事後才被發現。
+            </p>
+            <p role="cell">
+              <strong>期限直接跟著案件走。</strong>
+              法定節點、到期日、待辦與逾期警示同步呈現，每一步都有明確負責人。
+            </p>
           </article>
-          <article>
-            <p class="service-mini">調查與處理過程</p>
-            <h3>外部律師與顧問資源引介</h3>
-            <p>視案件需要，引介外部律師、心理諮商等專業資源，協助企業在調查與處理過程中補足專業意見。</p>
+          <article role="row">
+            <h3 role="rowheader">程序完整</h3>
+            <p role="cell">
+              做過訪談或開過會，不代表能證明迴避、保護、協調及調查程序都已完成。
+            </p>
+            <p role="cell">
+              <strong>14 項程序逐步檢核。</strong>
+              從前置處置、證據保全、調查小組到結果審議，必要紀錄不再散落各處。
+            </p>
+          </article>
+          <article role="row">
+            <h3 role="rowheader">資料保密</h3>
+            <p role="cell">
+              信件一轉寄，申訴內容、醫療資訊與訪談資料可能擴散到不應看見的人。
+            </p>
+            <p role="cell">
+              <strong>敏感資料依角色隔離。</strong>
+              申訴人、承辦人、調查委員與主管各有查看範圍，重要操作與文件版本皆可查。
+            </p>
+          </article>
+          <article role="row">
+            <h3 role="rowheader">外部義務</h3>
+            <p role="cell">
+              申訴入口、公司內部處理與主管機關登錄經常混在一起，容易誤以為收到就等於完成。
+            </p>
+            <p role="cell">
+              <strong>收件、處理、登錄清楚分流。</strong>
+              依企業規模與案件情況管理內部程序，並提醒需要銜接的外部通知義務。
+            </p>
+          </article>
+          <article role="row">
+            <h3 role="rowheader">結案把關</h3>
+            <p role="cell">
+              寄出通知就算完成，改善是否落實、卷宗是否齊全，只能在事後一項一項追問。
+            </p>
+            <p role="cell">
+              <strong>結案不是按一下完成。</strong>
+              改善措施持續追蹤、卷宗逐項檢核，文件未齊先提醒，避免缺口被一起封存。
+            </p>
           </article>
         </div>
-        <div class="features-cta">
-          <a class="button secondary" href="#contact" data-topic-select="導入宸鑑評估">了解服務範圍</a>
-          <p>服務項目依方案而定，實際範圍請於洽談時確認；宸鑑不取代法律、勞務或調查專業意見。</p>
-        </div>
-      </section>
-
-      <!-- ── 三大事件 ── -->
-      <section class="section scenarios" id="scenarios">
-        <div class="section-heading narrow">
-          <p class="eyebrow">三大事件</p>
-          <h2>職場霸凌、性騷擾與<span class="nobr">不法侵害</span></h2>
-          <p>以下三類事件，均涉及申訴、調查、處理與改善要求。</p>
-        </div>
-        <p class="scenario-law-map" aria-label="事件類型與法規對照">
-          <span><strong>職場霸凌</strong> — 《職業安全衛生法》第 22-1 條</span>
-          <span><strong>工作場所性騷擾</strong> — 《性別平等工作法》</span>
-          <span><strong>職場不法侵害</strong> — 《職業安全衛生法》第 6 條</span>
+        <p class="service-note">
+          宸鑑提供流程與案件管理工具，不取代法律、勞務、心理或調查專業意見。
         </p>
-        <div class="scenario-grid">
-          <article>
-            <div class="scenario-visual visual-bullying" aria-hidden="true">
-              <span class="scenario-kicker">安全受理</span>
-              <strong>職場霸凌</strong>
-              <div class="scenario-ribbon"></div>
-              <div class="scenario-dots"></div>
-            </div>
-            <p class="scenario-tag">Workplace Bullying</p>
-            <p>依職安法要求建立申訴管道、書面規範與後續處理流程。</p>
-            <ul>
-              <li>言語暴力</li>
-              <li>社交排斥</li>
-              <li>職務干預</li>
-              <li>權力濫用</li>
-            </ul>
-          </article>
-          <article>
-            <div class="scenario-visual visual-harassment" aria-hidden="true">
-              <span class="scenario-kicker">申訴與保護</span>
-              <strong>工作場所性騷擾</strong>
-              <div class="scenario-ribbon"></div>
-              <div class="scenario-dots"></div>
-            </div>
-            <p class="scenario-tag">Sexual Harassment</p>
-            <p>依性平法要求辦理申訴、調查、保護措施與補救處置。</p>
-            <ul>
-              <li>肢體碰觸騷擾</li>
-              <li>言語調侃暗示</li>
-              <li>交換條件壓迫</li>
-              <li>敵意環境騷擾</li>
-            </ul>
-          </article>
-          <article>
-            <div class="scenario-visual visual-infringement" aria-hidden="true">
-              <span class="scenario-kicker">風險辨識</span>
-              <strong>職場不法侵害</strong>
-              <div class="scenario-ribbon"></div>
-              <div class="scenario-dots"></div>
-            </div>
-            <p class="scenario-tag">Unlawful Infringement</p>
-            <p>依職安法要求建立申訴、調查及處理程序，並留存相關紀錄。</p>
-            <ul>
-              <li>身體侵害</li>
-              <li>精神心理侵害</li>
-              <li>言語文字侵害</li>
-              <li>第三方侵害</li>
-            </ul>
-          </article>
-        </div>
       </section>
 
-      <!-- ── 法定時限 ── -->
-      <section class="section compliance" id="compliance">
-        <div class="section-heading narrow">
-          <p class="eyebrow">法規程序</p>
-          <h2>法定時限</h2>
-          <p>以下時限主要依工作場所性騷擾申訴程序整理；職場霸凌與不法侵害亦須留存同等級紀錄。</p>
+      <section class="section pricing" id="pricing">
+        <div class="pricing-fixed-bg" aria-hidden="true"></div>
+        <header class="section-header pricing-heading" data-reveal>
+          <h2>
+            根據企業規模，
+            <br />
+            選擇最適合您的方案
+          </h2>
+        </header>
+        <div class="pricing-plans" data-reveal-group>
+          <article class="pricing-plan">
+            <div class="pricing-plan-head">
+              <span>方案 A</span>
+              <h3>基本版</h3>
+              <p>未滿 30 人｜精簡案件管理</p>
+            </div>
+            <ul>
+              <li>申訴建檔與案件集中管理</li>
+              <li>受理、處理期限與到期提醒</li>
+              <li>當事人保護與協調處理紀錄</li>
+              <li>文件、通知與改善歷程保存</li>
+            </ul>
+            <div class="pricing-action">
+              <a href="#contact" data-topic-select="基本版｜未滿 30 人">
+                立即預約了解
+              </a>
+            </div>
+          </article>
+          <article class="pricing-plan">
+            <div class="pricing-plan-head">
+              <span>方案 B</span>
+              <h3>進階版</h3>
+              <p>30–99 人｜制度與案件並行</p>
+            </div>
+            <ul>
+              <li>申訴管道與書面規範對應設定</li>
+              <li>承辦分工、訪談與證據紀錄</li>
+              <li>處理決定、通知與改善追蹤</li>
+              <li>包含 基本版 全部功能</li>
+            </ul>
+            <div class="pricing-action">
+              <a href="#contact" data-topic-select="進階版｜30–99 人">
+                立即預約了解
+              </a>
+            </div>
+          </article>
+          <article class="pricing-plan pricing-plan-full">
+            <div class="pricing-plan-head">
+              <span>方案 C</span>
+              <h3>專業版</h3>
+              <p>100 人（含）以上｜完整調查與治理</p>
+            </div>
+            <ul>
+              <li>完整十階段案件流程與法定期限警示</li>
+              <li>調查小組組成、外部成員與性別比例檢核</li>
+              <li>利益迴避、訪談、事證與調查報告版本管理</li>
+              <li>角色權限、操作歷程與敏感資料隔離</li>
+              <li>結果審議、申復、改善追蹤與卷宗檢核</li>
+              <li>包含 進階版 全部功能</li>
+            </ul>
+            <div class="pricing-action">
+              <a href="#contact" data-topic-select="專業版｜100 人（含）以上">
+                立即預約了解
+              </a>
+            </div>
+          </article>
         </div>
-        <div class="compliance-card">
-          <div class="record-stack" aria-label="申訴受理及處理期限">
-            <div class="record-stack-title">
-              <strong>申訴受理及處理期限</strong>
-              <span>流程節點與時限</span>
-            </div>
-            <div class="record-timeline">
-              <article>
-                <span>01</span>
-                <strong>決定是否受理</strong>
-                <small>管制時限</small>
-                <p>接獲申訴後 <strong class="record-deadline">10 個工作日內</strong></p>
-              </article>
-              <article>
-                <span>02</span>
-                <strong>登錄系統</strong>
-                <small>管制時限</small>
-                <p>受理翌日起 <strong class="record-deadline">7 個工作日內</strong></p>
-              </article>
-              <article>
-                <span>03</span>
-                <strong>組成調查小組</strong>
-                <small>管制時限</small>
-                <p>受理申訴日起 <strong class="record-deadline">15 個工作日內</strong></p>
-              </article>
-              <article>
-                <span>04</span>
-                <strong>完成調查報告</strong>
-                <small>管制時限</small>
-                <p>調查小組成立翌日起 <strong class="record-deadline">2 個月內</strong>，必要時延長 <strong class="record-deadline">1 個月</strong></p>
-              </article>
-              <article>
-                <span>05</span>
-                <strong>作成決定</strong>
-                <small>管制時限</small>
-                <p>調查報告完成之日起 <strong class="record-deadline">1 個月內</strong></p>
-              </article>
-              <article>
-                <span>06</span>
-                <strong>通知當事人並登錄</strong>
-                <small>管制時限</small>
-                <p>作成決定之日起 <strong class="record-deadline">10 個工作日內</strong></p>
-              </article>
-            </div>
-            <div class="record-reminder">
-              <strong>調查期間應提供申訴人必要協助與保護措施</strong>
-            </div>
-            <div class="record-scale-note">
-              <article>
-                <strong>30 人以下</strong>
-                <p>接獲申訴翌日起 3 個月內作成決定，必要時得延長 1 個月。</p>
-              </article>
-              <article>
-                <strong>30 人以上未達 100 人</strong>
-                <p>接獲申訴翌日起 4 個月內作成決定，必要時得延長 1 個月。</p>
-              </article>
-            </div>
-          </div>
-          <p class="compliance-disclaimer">宸鑑不取代法律、勞務或調查專業意見。</p>
-        </div>
+        <p class="pricing-note">
+          方案功能為初步規劃示意；正式報價與導入範圍將依企業人數、案件量、既有流程及客製需求確認。
+        </p>
       </section>
 
-      <!-- ── 資料保護原則 ── -->
-      <section class="section security" id="security">
-        <div class="section-heading narrow">
-          <p class="eyebrow">資料保護原則</p>
-          <h2>敏感案件資料，需要被<span class="nobr">謹慎對待</span></h2>
-          <p>職場事件涉及當事人隱私與高度敏感資訊，宸鑑在系統設計上依循以下原則處理相關資料。</p>
-        </div>
-        <div class="security-grid">
-          <article class="security-card">
-            <h3>角色分級存取</h3>
-            <p>依 HR、主管、調查委員、外部委員等角色設定可見範圍，非相關人員無法檢視案件內容。</p>
-          </article>
-          <article class="security-card">
-            <h3>資料集中留存</h3>
-            <p>案件文件、紀錄與歷程集中保存，避免散落在個人信件、聊天工具或本機檔案。</p>
-          </article>
-          <article class="security-card">
-            <h3>操作留有軌跡</h3>
-            <p>案件狀態變更與關鍵操作留下紀錄，供內部稽核與回溯查驗。</p>
-          </article>
-          <article class="security-card">
-            <h3>持續強化中</h3>
-            <p>我們正依企業需求逐步強化資訊安全與資料保護機制，實際作法歡迎於洽談時進一步了解。</p>
-          </article>
-        </div>
-      </section>
-
-      <!-- ── 常見問題 ── -->
       <section class="section faq" id="faq">
-        <div class="section-heading narrow">
-          <p class="eyebrow">常見問題</p>
-          <h2>常見法規與程序問題</h2>
+        <header class="section-header compact" data-reveal>
+          <h2>
+            關於宸鑑，
+            <br />
+            企業最常問的問題。
+          </h2>
+          <p>
+            從罰鍰條件、企業規模、調查程序到系統定位，先把最容易混淆的地方說清楚。
+          </p>
+        </header>
+        <div class="faq-groups" data-reveal>
+          <section class="faq-group" aria-labelledby="faq-law-title">
+            <header>
+              <h3 id="faq-law-title">法規與適用</h3>
+              <p>先確認義務、對象與啟動條件</p>
+            </header>
+            <div class="faq-list">
+              <details>
+                <summary>哪些企業適合導入宸鑑？</summary>
+                <p>
+                  只要企業需要正式管理敏感職場申訴、避免案件散落於信箱與個人電腦，就能使用；法定義務與流程設定則應依
+                  10 人、30 人及 100 人等企業規模調整。
+                </p>
+              </details>
+              <details>
+                <summary>不同規模的企業，可以使用同一套處理期限嗎？</summary>
+                <p>
+                  不宜直接套用。未滿 30 人、30 人以上未滿 100 人，以及 100
+                  人以上企業的處理期限與調查要求並不完全相同，流程應依企業規模設定。
+                </p>
+              </details>
+              <details>
+                <summary>員工沒有正式申訴，公司就可以先不處理嗎？</summary>
+                <p>
+                  不一定。依職安法第 22-2 條與性平法第 13 條，雇主「知悉」相關情形時即可能負有釐清、保護或採取立即有效措施的義務，不能只等待正式表單。
+                </p>
+              </details>
+              <details>
+                <summary>職場霸凌申訴可以匿名提出嗎？</summary>
+                <p>
+                  是否受理匿名申訴及後續如何查證，應依適用法規、企業規範與可取得事證判斷。即使資訊不完整，企業仍應先評估是否已知悉風險，以及是否需要採取保護或釐清措施。
+                </p>
+              </details>
+              <details>
+                <summary>最高負責人被申訴，公司可能不是第一個知道？</summary>
+                <p>
+                  被申訴人為最高負責人時，勞工得直接向地方主管機關申訴。企業仍應預先建立獨立入口、權限邊界與可交付的處理紀錄。
+                </p>
+              </details>
+              <details>
+                <summary>哪些情況可能面臨最高 300 萬元罰鍰？</summary>
+                <p>
+                  不是所有案件都會處 300 萬元。依職安法第 43 條，須有違反特定職場霸凌或不法侵害相關義務，並導致職業病或工作相關疾病等法定情形，才適用 5–300 萬元罰鍰。
+                </p>
+              </details>
+            </div>
+          </section>
+          <section class="faq-group" aria-labelledby="faq-process-title">
+            <header>
+              <h3 id="faq-process-title">案件處理與調查</h3>
+              <p>受理之後，重要的是如何留下依據</p>
+            </header>
+            <div class="faq-list">
+              <details>
+                <summary>調查小組找三個人開會就算完成嗎？</summary>
+                <p>
+                  不是。100 人以上企業的調查小組另有人數、外部專業人士與性別比例要求，內部調查成員也有教育訓練要求。
+                </p>
+              </details>
+              <details>
+                <summary>訪談、迴避與證據保全需要留下紀錄嗎？</summary>
+                <p>
+                  需要。調查應給予陳述與答辯機會，訪談應作成紀錄，並落實利益迴避、身分保密與證據保全。
+                </p>
+              </details>
+              <details>
+                <summary>調查程序有問題，補文件就可以嗎？</summary>
+                <p>
+                  不一定。職場霸凌調查結果若違反準則且程序有重大瑕疵，主管機關或勞動檢查機構得要求重新調查。
+                </p>
+              </details>
+              <details>
+                <summary>最高主管是被申訴人時，資料怎麼避免被看到？</summary>
+                <p>
+                  可依案件角色建立獨立的查看與操作權限，限制利害關係人接觸案件內容；企業仍須依實際情況安排適當的受理、調查與外部申訴程序。
+                </p>
+              </details>
+              <details>
+                <summary>案件結案後，企業責任就結束了嗎？</summary>
+                <p>
+                  相關執行紀錄應依法保存，雇主仍須追蹤、考核與監督改善，並避免對申訴人或協助申訴者作成不利處分。
+                </p>
+              </details>
+              <details>
+                <summary>案件結案後，資料可以直接刪除嗎？</summary>
+                <p>
+                  相關執行紀錄原則上應依法保存 3 年，改善措施也可能需要持續追蹤。實際保存範圍與方式仍應依最新法規、個案與企業內部規範判斷。
+                </p>
+              </details>
+            </div>
+          </section>
+          <section class="faq-group" aria-labelledby="faq-product-title">
+            <header>
+              <h3 id="faq-product-title">宸鑑定位與導入</h3>
+              <p>系統能協助什麼、不能取代什麼</p>
+            </header>
+            <div class="faq-list">
+              <details>
+                <summary>主管機關登錄系統和宸鑑有什麼不同？</summary>
+                <p>
+                  主管機關系統用於依法辦理外部登錄、通知或資料提供；宸鑑管理的是企業內部從受理、調查到改善與歸檔的完整案件歷程，兩者不能互相取代。
+                </p>
+              </details>
+              <details>
+                <summary>已經有申訴信箱和 HR，還缺什麼？</summary>
+                <p>
+                  信箱只能證明「收到」。企業還需要證明何時受理、如何調查、誰做決定、是否利益迴避、何時通知，以及改善是否完成。
+                </p>
+              </details>
+              <details>
+                <summary>除了職場霸凌，宸鑑還能管理哪些事件？</summary>
+                <p>
+                  系統可依流程設定管理職場霸凌、工作場所性騷擾與職場不法侵害等事件，並分別保留案件類型、處理節點、文件與結案結果。
+                </p>
+              </details>
+              <details>
+                <summary>宸鑑會自動判定申訴是否成立嗎？</summary>
+                <p>
+                  不會。事實認定與處理決定仍應由具權責的人員或調查小組依個案資料作成；宸鑑負責管理程序、文件、權限與決策紀錄。
+                </p>
+              </details>
+              <details>
+                <summary>宸鑑可以取代律師或外部調查人員嗎？</summary>
+                <p>
+                  不能。宸鑑是流程與案件管理工具，不取代法律、勞務、心理或調查專業意見；企業仍應依個案需求尋求適當專業協助。
+                </p>
+              </details>
+              <details>
+                <summary>導入宸鑑後，原本制度與表單要全部重做嗎？</summary>
+                <p>
+                  建議先盤點現有制度與表單，再依企業規模與實際流程補足缺口，逐步將權限、期限、文件與處理紀錄整合至宸鑑。
+                </p>
+              </details>
+            </div>
+          </section>
         </div>
-        <div class="faq-list">
-          <details open>
-            <summary>我們已經有申訴信箱和 HR，為什麼還需要宸鑑？</summary>
-            <p>申訴信箱解決的是入口；宸鑑協助整理受理後的追蹤、紀錄、權限與改善流程。</p>
-          </details>
-          <details>
-            <summary>宸鑑可以協助哪些職場事件？</summary>
-            <p>職場霸凌、工作場所性騷擾、職場不法侵害，以及其他需受理與追蹤的內部事件。</p>
-          </details>
-          <details>
-            <summary>導入需要多久？現有流程要全部換掉嗎？</summary>
-            <p>不一定需要全部重建。可配合既有入口與 HR 流程，補足受理後的處理節點與紀錄要求。</p>
-          </details>
-        </div>
+        <p class="legal-note faq-legal-note">
+          本頁內容依現行法規整理，僅供企業初步了解。實際適用仍應以主管機關公布之最新法規及個案情況為準。
+        </p>
       </section>
 
-      <!-- ── 聯絡我們 ── -->
-      <section class="section contact" id="contact">
-        <div class="contact-copy">
-          <p class="eyebrow">聯絡我們</p>
-          <h2>先檢視流程是否可遵循</h2>
-          <p>若已有申訴入口，下一步是檢視受理、調查、留痕與改善流程是否完整。</p>
-          <ul class="consult-list">
-            <li>檢視現有申訴與處理流程</li>
-            <li>對照法規要求所需紀錄與權限</li>
-            <li>說明宸鑑如何協助整理流程</li>
-          </ul>
+      <section class="contact" id="contact">
+        <div class="contact-copy" data-reveal>
+          <h2>
+            <span>花 30 分鐘，</span>
+            <span>檢視現有申訴流程</span>
+          </h2>
+          <p>
+            別等案件發生，才發現流程有問題。我們會依企業規模與現有制度，逐一檢視申訴入口、法定期限、調查權限、文件保存及改善追蹤是否完整到位。
+          </p>
+          <ol class="contact-checklist">
+            <li>
+              <div>
+                <strong>制度</strong>
+                <p>確認現有規範與申訴入口是否能實際運作</p>
+              </div>
+            </li>
+            <li>
+              <div>
+                <strong>流程</strong>
+                <p>找出最容易逾期、漏接與失去紀錄的節點</p>
+              </div>
+            </li>
+            <li>
+              <div>
+                <strong>權限</strong>
+                <p>盤點敏感案件由誰查看、處理與交接</p>
+              </div>
+            </li>
+            <li>
+              <div>
+                <strong>系統</strong>
+                <p>示範宸鑑如何建立完整、可追溯的處理歷程</p>
+              </div>
+            </li>
+          </ol>
         </div>
-        <form class="contact-form" data-contact-form>
-          <h3>聯絡宸誠資訊</h3>
-          <label>
-            公司名稱
-            <input name="company" autocomplete="organization" required />
-          </label>
-          <div class="form-row">
+        <form class="contact-form" data-contact-form data-reveal>
+          <div class="form-heading">
+            <h3>免費檢視流程或預約實機展示</h3>
+            <span>
+              選擇你想了解的方式，送出後我們將於 2 個工作天內與您聯繫。
+            </span>
+          </div>
+          <div class="form-grid">
+            <label>
+              公司名稱
+              <input name="company" autocomplete="organization" required />
+            </label>
             <label>
               姓名
               <input name="name" autocomplete="name" required />
@@ -708,32 +1223,35 @@
               職稱或部門
               <input name="role" autocomplete="organization-title" />
             </label>
-          </div>
-          <div class="form-row">
             <label>
               Email
               <input type="email" name="email" autocomplete="email" required />
             </label>
             <label>
               聯絡電話
-              <input name="phone" autocomplete="tel" />
+              <input type="tel" name="phone" autocomplete="tel" />
+            </label>
+            <label>
+              公司人數
+              <select name="size">
+                <option value="">請選擇</option>
+                <option>30 人以下</option>
+                <option>30-99 人</option>
+                <option>100-500 人</option>
+                <option>501-1000 人</option>
+                <option>1000 人以上</option>
+              </select>
             </label>
           </div>
           <label>
-            公司人數
-            <select name="size">
-              <option value="">請選擇</option>
-              <option>50 人以下</option>
-              <option>51-200 人</option>
-              <option>201-500 人</option>
-              <option>501-1000 人</option>
-              <option>1000 人以上</option>
-            </select>
-          </label>
-          <label>
-            想了解的議題
+            想諮詢的內容
             <select name="topic" required>
               <option value="">請選擇</option>
+              <option>申訴流程免費健檢</option>
+              <option>預約宸鑑實機展示</option>
+              <option>基本版｜未滿 30 人</option>
+              <option>進階版｜30–99 人</option>
+              <option>專業版｜100 人（含）以上</option>
               <option>職場霸凌事件處理</option>
               <option>工作場所性騷擾申訴流程</option>
               <option>職場不法侵害處理程序</option>
@@ -745,43 +1263,108 @@
             備註
             <textarea name="message" rows="4"></textarea>
           </label>
-          <p class="form-note">填寫後我們將於 2 個工作天內回覆，安排初步了解。</p>
-          <button class="button primary" type="submit">送出聯絡需求</button>
+          <button class="button button-submit" type="submit">
+            送出預約表單
+          </button>
           <p class="form-status" role="status" data-form-status hidden></p>
         </form>
       </section>
-
     </main>
 
+    <nav class="floating-actions" aria-label="快速操作">
+      <a
+        class="floating-action floating-line"
+        href="#contact"
+        aria-label="LINE 聯絡"
+      >
+        <svg viewBox="0 0 48 48" aria-hidden="true">
+          <path
+            d="M24 6C13.5 6 5 13.2 5 22.1c0 8 6.7 14.7 15.8 15.9 1.5.3 1.3 1.1 1 3.6l-.2 1.4c-.1.4-.3 1.7 1.6.9 1.9-.8 10.1-5.9 13.8-10.1 4-4.4 6-7.9 6-11.7C43 13.2 34.5 6 24 6Z"
+            fill="currentColor"
+          />
+          <text x="24" y="25.7" text-anchor="middle">LINE</text>
+        </svg>
+      </a>
+      <a
+        class="floating-action floating-top"
+        href="#top"
+        aria-label="回到頁面頂端"
+      >
+        <b aria-hidden="true">▲</b>
+        <span>TOP</span>
+      </a>
+    </nav>
+
     <footer class="site-footer">
-      <div>
+      <div class="footer-identity">
         <a class="brand footer-brand" href="#top">
-          <img class="brand-logo" src="assets/brand/cheninspect-logo.png" alt="" />
+          <img src="assets/brand/cheninspect-logo.png" alt="" />
           <span>
             <strong>宸鑑</strong>
-            <small class="brand-tagline">企業職場霸凌管理平台</small>
+            <small>企業職場霸凌管理平台</small>
           </span>
         </a>
-        <p>法遵，是起點。信任，才是終點。</p>
-        <p class="footer-company"><a href="../">宸誠資訊股份有限公司</a></p>
-        <p class="footer-legal" id="footer-year">© 2026 宸鑑. All rights reserved.</p>
       </div>
-      <div>
-        <strong>宸誠資訊 CHENCHENG INFOTECH</strong>
-        <nav aria-label="頁尾導覽">
-          <a href="#new-law-intro">7/1 新制</a>
-          <a href="#features">核心功能</a>
-          <a href="#solution">處理流程</a>
-          <a href="#services">服務項目</a>
-          <a href="#scenarios">三大事件</a>
-          <a href="#compliance">法定時限</a>
-          <a href="#security">資料保護</a>
-          <a href="#faq">常見問題</a>
-          <a href="#contact">聯絡我們</a>
-        </nav>
+      <nav class="footer-nav" aria-label="頁尾導覽">
+        <strong>網站導覽</strong>
+        <a href="#law">法規罰鍰</a>
+        <a href="#gaps">企業風險</a>
+        <a href="#features">宸鑑系統功能</a>
+        <a href="#pricing">方案費用</a>
+        <a href="#faq">常見問題</a>
+        <a href="#contact">預約實機演示</a>
+      </nav>
+      <div class="footer-contact">
+        <strong>聯絡宸鑑</strong>
+        <div class="footer-socials">
+          <a href="#contact" aria-label="Facebook" title="Facebook">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                class="is-fill"
+                d="M13.7 21v-8h2.7l.4-3h-3.1V8.1c0-.9.3-1.5 1.6-1.5H17V4a23 23 0 0 0-2.4-.1c-2.4 0-4.1 1.5-4.1 4.2V10H8v3h2.5v8h3.2Z"
+              />
+            </svg>
+          </a>
+          <a href="#contact" aria-label="Instagram" title="Instagram">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="3.5" y="3.5" width="17" height="17" rx="4" />
+              <circle cx="12" cy="12" r="4" />
+              <circle cx="17.5" cy="6.7" r="1" class="is-fill" />
+            </svg>
+          </a>
+          <a href="#contact" aria-label="LINE" title="LINE">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                class="is-fill"
+                d="M20.5 11.2c0-4-3.8-7.2-8.5-7.2s-8.5 3.2-8.5 7.2c0 3.6 3.2 6.6 7.4 7.1.4.1.4.3.3.8l-.1.8c-.1.4.2.6.6.4 2.1-1.1 4.9-3 6.5-4.8 1.5-1.6 2.3-2.9 2.3-4.3Z"
+              />
+            </svg>
+          </a>
+          <a
+            href="mailto:contact@chenchengtech.com"
+            aria-label="Email"
+            title="Email"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="3" y="5" width="18" height="14" rx="2" />
+              <path d="m4 7 8 6 8-6" />
+            </svg>
+          </a>
+          <a href="https://chenchengtech.com/" aria-label="宸誠資訊網站" title="官方網站">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="9" />
+              <path
+                d="M3.5 12h17M12 3c2.3 2.5 3.5 5.5 3.5 9S14.3 18.5 12 21c-2.3-2.5-3.5-5.5-3.5-9S9.7 5.5 12 3Z"
+              />
+            </svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p><a href="https://chenchengtech.com/">宸誠資訊股份有限公司</a></p>
+        <p id="footer-year">© 2026 宸鑑. All rights reserved.</p>
       </div>
     </footer>
-
     <script src="app.js"></script>
   </body>
 </html>
