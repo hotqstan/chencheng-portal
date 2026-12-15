@@ -1,0 +1,17 @@
+<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><title>宸護網站流量統計</title></head><body><script>
+  const origin = 'https://care.chenchengtech.com';
+  const allowed = new Set(['chencare_article_view', 'chencare_demo_click', 'chencare_demo_request_sent']);
+  if (window.parent !== window && location.hostname === 'care.chenchengtech.com') {
+   window.dataLayer = [{ 'gtm.start': Date.now(), event: 'gtm.js' }];
+   window.addEventListener('message', ({source, origin: sender, data}) => {
+    if (source !== window.parent || sender !== origin || !data || !allowed.has(data.event)) return;
+    if (typeof data.page_path !== 'string' || !/^\/articles\/(?:[a-z0-9-]+\/)?$/.test(data.page_path)) return;
+    window.dataLayer.push({event: data.event, page_path: data.page_path});
+   });
+   const script = document.createElement('script');
+   script.async = true;
+   script.referrerPolicy = 'no-referrer';
+   script.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-MR545QC8';
+   document.head.append(script);
+  }
+ </script></body></html>

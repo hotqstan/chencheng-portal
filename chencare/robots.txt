@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /articles/
+Disallow: /analytics/
+Sitemap: https://care.chenchengtech.com/sitemap-articles.xml
